@@ -1,75 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 556" font-family="'Hiragino Kaku Gothic ProN','Meiryo','Noto Sans CJK JP',sans-serif">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#8a6a1f"/>
-    </marker>
-    <marker id="inherit" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
-      <path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2f3a66" stroke-width="1.5"/>
-    </marker>
-  </defs>
-  <rect width="960" height="556" fill="#fbf7ee"/>
-
-  <!-- Stage -->
-  <rect x="20" y="20" width="400" height="140" rx="12" fill="#fff3cf" stroke="#e0a020" stroke-width="2"/>
-  <text x="36" y="46" font-size="17" font-weight="bold" fill="#1f2b52">Stage（ステージ）</text>
-  <rect x="36" y="60" width="222" height="84" rx="8" fill="#ffffff" stroke="#e0a020"/>
-  <text x="48" y="84" font-size="15" font-weight="bold" fill="#1f2b52">GimmickManager</text>
-  <text x="48" y="106" font-size="12.5" fill="#444">全ギミックを1本のリストで持つ</text>
-  <text x="46" y="126" font-size="11.5" fill="#9a5b00">vector&lt;unique_ptr&lt;GimmickBase&gt;&gt;</text>
-  <rect x="268" y="60" width="140" height="84" rx="8" fill="#ffffff" stroke="#e0a020"/>
-  <text x="278" y="84" font-size="15" font-weight="bold" fill="#1f2b52">LightTracer</text>
-  <text x="278" y="106" font-size="12.5" fill="#444">光の経路を計算</text>
-  <text x="278" y="126" font-size="12.5" fill="#444">（種類を知らない）</text>
-
-  <!-- Registry -->
-  <rect x="520" y="20" width="420" height="140" rx="12" fill="#fff3cf" stroke="#e0a020" stroke-width="2"/>
-  <text x="536" y="46" font-size="17" font-weight="bold" fill="#1f2b52">GimmickRegistry（登録表）</text>
-  <text x="536" y="72" font-size="13" fill="#9a5b00">{ "Door", [](p){ return make_unique&lt;Door&gt;(…); } },</text>
-  <text x="536" y="92" font-size="13" fill="#444">新しいギミックは、ここに1行足すだけ</text>
-  <rect x="536" y="104" width="186" height="42" rx="8" fill="#ffffff" stroke="#e0a020"/>
-  <text x="548" y="130" font-size="13" fill="#1f2b52">StageEditor の追加ボタン</text>
-  <rect x="736" y="104" width="190" height="42" rx="8" fill="#ffffff" stroke="#e0a020"/>
-  <text x="748" y="130" font-size="13" fill="#1f2b52">StageLoader（"type"で作る）</text>
-
-  <!-- arrow manager -> base -->
-  <line x1="136" y1="146" x2="300" y2="196" stroke="#8a6a1f" stroke-width="2" marker-end="url(#arrow)"/>
-  <!-- registry -> base -->
-  <line x1="700" y1="160" x2="640" y2="196" stroke="#8a6a1f" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
-  <text x="684" y="186" font-size="12" fill="#8a6a1f">作る</text>
-
-  <!-- GimmickBase -->
-  <rect x="290" y="198" width="380" height="150" rx="12" fill="#2f3a66" stroke="#e3b341" stroke-width="2"/>
-  <text x="480" y="226" font-size="18" font-weight="bold" fill="#ffe7a3" text-anchor="middle">GimmickBase（抽象クラス）</text>
-  <text x="306" y="254" font-size="13.5" fill="#fff3cf">ゲーム中： GetUpdatePhase / Update / GetCollision</text>
-  <text x="306" y="276" font-size="13.5" fill="#fff3cf">光：　　　 IntersectLight / CollectEmittedRays</text>
-  <text x="306" y="298" font-size="13.5" fill="#fff3cf">信号：　　 IsSignalSource / IsSignalOn</text>
-  <text x="306" y="320" font-size="13.5" fill="#fff3cf">エディター： DrawEditor / DrawInspector</text>
-  <text x="306" y="340" font-size="13.5" fill="#fff3cf">ファイル： Serialize ／ 複製・Undo： Clone</text>
-
-  <!-- point / line gimmicks -->
-  <rect x="20" y="400" width="230" height="130" rx="12" fill="#ffffff" stroke="#c9b37a" stroke-width="1.5"/>
-  <text x="34" y="426" font-size="14" font-weight="bold" fill="#a86400">点・線で置く</text>
-  <text x="34" y="456" font-size="14" fill="#26283a">EmitRay（光源・色の光）</text>
-  <text x="34" y="482" font-size="14" fill="#26283a">LightMirror（反射鏡）</text>
-  <text x="34" y="506" font-size="12" fill="#666">　回す・レール・固定</text>
-  <line x1="135" y1="400" x2="330" y2="350" stroke="#2f3a66" stroke-width="1.5" marker-end="url(#inherit)"/>
-
-  <!-- RectGimmick -->
-  <rect x="380" y="392" width="200" height="50" rx="10" fill="#fff3cf" stroke="#e0a020" stroke-width="2"/>
-  <text x="480" y="414" font-size="15" font-weight="bold" fill="#1f2b52" text-anchor="middle">RectGimmick</text>
-  <text x="480" y="433" font-size="12" fill="#444" text-anchor="middle">矩形で置く物の共通部分</text>
-  <line x1="480" y1="392" x2="480" y2="350" stroke="#2f3a66" stroke-width="1.5" marker-end="url(#inherit)"/>
-
-  <!-- children chips -->
-  <g font-size="13" fill="#26283a">
-    <rect x="270" y="470" width="150" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="282" y="490">StageBlock 地形</text>
-    <rect x="430" y="470" width="180" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="442" y="490">LightReceiver 光スイッチ</text>
-    <rect x="620" y="470" width="100" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="632" y="490">Door 扉</text>
-    <rect x="730" y="470" width="110" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="742" y="490">IceBlock 氷</text>
-
-    <rect x="270" y="508" width="210" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="282" y="528">DarkZone・FrontWall 暗闇</text>
-    <rect x="490" y="508" width="210" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="502" y="528">MovingBlock ソーラーの足場</text>
-    <rect x="710" y="508" width="190" height="30" rx="6" fill="#ffffff" stroke="#c9b37a"/><text x="722" y="528">ColorReceiver 色センサー</text>
-  </g>
-  <line x1="480" y1="470" x2="480" y2="444" stroke="#2f3a66" stroke-width="1.5" marker-end="url(#inherit)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdb"/></marker><marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a9a4b"/></marker><marker id="inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L13,7 L0,14 z" fill="#ffffff" stroke="#52606d" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="960" fill="#ffffff"/>
+<rect x="55" y="30" width="255" height="66" rx="10" fill="#f3f5f8" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="182.5" y="59" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="18" font-weight="bold" fill="#1f2933" text-anchor="middle">ステージの更新</text>
+<text x="182.5" y="82" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">Stage</text>
+<line x1="182.5" y1="96" x2="182.5" y2="126" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="333" y="30" width="255" height="66" rx="10" fill="#f3f5f8" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="460.5" y="59" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="18" font-weight="bold" fill="#1f2933" text-anchor="middle">光の計算</text>
+<text x="460.5" y="82" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">LightTracer</text>
+<line x1="460.5" y1="96" x2="460.5" y2="126" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="611" y="30" width="255" height="66" rx="10" fill="#f3f5f8" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="738.5" y="59" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="18" font-weight="bold" fill="#1f2933" text-anchor="middle">ステージエディター</text>
+<text x="738.5" y="82" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">StageEditor</text>
+<line x1="738.5" y1="96" x2="738.5" y2="126" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="889" y="30" width="255" height="66" rx="10" fill="#f3f5f8" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="1016.5" y="59" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="18" font-weight="bold" fill="#1f2933" text-anchor="middle">ステージの読み込み</text>
+<text x="1016.5" y="82" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">JSON → ギミック</text>
+<line x1="1016.5" y1="96" x2="1016.5" y2="126" stroke="#9aa5b1" stroke-width="2"/>
+<line x1="182.5" y1="126" x2="1016.5" y2="126" stroke="#9aa5b1" stroke-width="2"/>
+<text x="600" y="150" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="17" font-weight="bold" fill="#2f6fdb" text-anchor="middle">どれも仮想関数を呼ぶだけ ＝ ギミックの種類を知らない</text>
+<line x1="300" y1="126" x2="300" y2="170" stroke="#9aa5b1" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="950" y1="126" x2="950" y2="170" stroke="#9aa5b1" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="55" y="172" width="590" height="78" rx="10" fill="#e8f1fd" stroke="#2f6fdb" stroke-width="2"/>
+<text x="350" y="204" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="20" font-weight="bold" fill="#2f6fdb" text-anchor="middle">GimmickManager</text>
+<text x="350" y="230" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="middle">全ギミックを1本のリストで持つ（unique_ptr）</text>
+<rect x="700" y="172" width="445" height="78" rx="10" fill="#e8f1fd" stroke="#2f6fdb" stroke-width="2"/>
+<text x="922" y="204" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="19" font-weight="bold" fill="#2f6fdb" text-anchor="middle">GimmickRegistry（登録表）</text>
+<text x="922" y="230" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="middle">種類の名前 → そのギミックを作る関数</text>
+<line x1="700" y1="211" x2="648" y2="211" stroke="#2f6fdb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+<text x="674" y="202" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#2f6fdb" text-anchor="middle">作る</text>
+<line x1="350" y1="250" x2="350" y2="298" stroke="#9aa5b1" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="362" y="282" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">持っている</text>
+<rect x="55" y="300" width="1090" height="262" rx="14" fill="#fff6e6" stroke="#e08a00" stroke-width="2.5"/>
+<text x="600" y="336" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="24" font-weight="bold" fill="#e08a00" text-anchor="middle">GimmickBase</text>
+<text x="600" y="362" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="middle">すべてのギミックが継承する基底クラス。仮想関数を4つのまとまりに分けている</text>
+<rect x="75.0" y="382" width="245.25" height="160" rx="10" fill="#ffffff" stroke="#f2c37a" stroke-width="1.5"/>
+<rect x="75.0" y="382" width="245.25" height="30" rx="10" fill="#e08a00"/>
+<rect x="75.0" y="402" width="245.25" height="10" fill="#e08a00"/>
+<text x="197.625" y="403" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">ゲーム中</text>
+<text x="87.0" y="434" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">GetUpdatePhase</text>
+<text x="87.0" y="452" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">何番目に動くか</text>
+<text x="87.0" y="474" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">Update</text>
+<text x="87.0" y="492" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">毎フレームの更新</text>
+<text x="87.0" y="514" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">GetCollision</text>
+<text x="87.0" y="532" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">当たり判定の形</text>
+<rect x="343.25" y="382" width="245.25" height="160" rx="10" fill="#ffffff" stroke="#f2c37a" stroke-width="1.5"/>
+<rect x="343.25" y="382" width="245.25" height="30" rx="10" fill="#e08a00"/>
+<rect x="343.25" y="402" width="245.25" height="10" fill="#e08a00"/>
+<text x="465.875" y="403" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">光</text>
+<text x="355.25" y="434" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">IntersectLight</text>
+<text x="355.25" y="452" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">光が当たったらどうなるか</text>
+<text x="355.25" y="474" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">CollectEmittedRays</text>
+<text x="355.25" y="492" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">光を出す（光源）</text>
+<rect x="611.5" y="382" width="245.25" height="160" rx="10" fill="#ffffff" stroke="#f2c37a" stroke-width="1.5"/>
+<rect x="611.5" y="382" width="245.25" height="30" rx="10" fill="#e08a00"/>
+<rect x="611.5" y="402" width="245.25" height="10" fill="#e08a00"/>
+<text x="734.125" y="403" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">信号</text>
+<text x="623.5" y="434" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">IsSignalSource</text>
+<text x="623.5" y="452" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">扉などのきっかけになるか</text>
+<text x="623.5" y="474" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">IsSignalOn</text>
+<text x="623.5" y="492" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">今オンになっているか</text>
+<rect x="879.75" y="382" width="245.25" height="160" rx="10" fill="#ffffff" stroke="#f2c37a" stroke-width="1.5"/>
+<rect x="879.75" y="382" width="245.25" height="30" rx="10" fill="#e08a00"/>
+<rect x="879.75" y="402" width="245.25" height="10" fill="#e08a00"/>
+<text x="1002.375" y="403" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">エディター・ファイル</text>
+<text x="891.75" y="434" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">DrawEditor / DrawInspector</text>
+<text x="891.75" y="452" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">表示・欄</text>
+<text x="891.75" y="474" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">Serialize</text>
+<text x="891.75" y="492" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">JSONの読み書き</text>
+<text x="891.75" y="514" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="start">Clone</text>
+<text x="891.75" y="532" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">複製・Undo</text>
+<line x1="600" y1="602" x2="600" y2="564" stroke="#52606d" stroke-width="1.5" marker-end="url(#inherit)"/>
+<line x1="350.0" y1="602" x2="1040.0" y2="602" stroke="#52606d" stroke-width="1.5"/>
+<line x1="350.0" y1="602" x2="350.0" y2="634" stroke="#52606d" stroke-width="1.5"/>
+<rect x="55" y="634" width="590" height="64" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="350.0" y="661" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">RectGimmick</text>
+<text x="350.0" y="684" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">矩形で置くギミックの共通部分</text>
+<line x1="805.0" y1="602" x2="805.0" y2="634" stroke="#52606d" stroke-width="1.5"/>
+<rect x="700" y="634" width="210" height="64" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="805.0" y="661" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">LightMirror</text>
+<text x="805.0" y="684" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">反射鏡</text>
+<line x1="1040.0" y1="602" x2="1040.0" y2="634" stroke="#52606d" stroke-width="1.5"/>
+<rect x="935" y="634" width="210" height="64" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="1040.0" y="661" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">EmitRay</text>
+<text x="1040.0" y="684" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">光源</text>
+<line x1="350.0" y1="732" x2="350.0" y2="700" stroke="#52606d" stroke-width="1.5" marker-end="url(#inherit)"/>
+<line x1="110.0" y1="732" x2="110.0" y2="762" stroke="#52606d" stroke-width="1.5"/>
+<rect x="55.0" y="762" width="110.0" height="60" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="110.0" y="787" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">Door</text>
+<text x="110.0" y="808" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">扉</text>
+<line x1="230.0" y1="732" x2="230.0" y2="762" stroke="#52606d" stroke-width="1.5"/>
+<rect x="175.0" y="762" width="110.0" height="60" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="230.0" y="787" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">LightReceiver</text>
+<text x="230.0" y="808" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">受光器</text>
+<line x1="350.0" y1="732" x2="350.0" y2="762" stroke="#52606d" stroke-width="1.5"/>
+<rect x="295.0" y="762" width="110.0" height="60" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="350.0" y="787" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">IceBlock</text>
+<text x="350.0" y="808" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">氷</text>
+<line x1="470.0" y1="732" x2="470.0" y2="762" stroke="#52606d" stroke-width="1.5"/>
+<rect x="415.0" y="762" width="110.0" height="60" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="470.0" y="787" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">DarkZone</text>
+<text x="470.0" y="808" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">暗闇</text>
+<line x1="590.0" y1="732" x2="590.0" y2="762" stroke="#52606d" stroke-width="1.5"/>
+<rect x="535.0" y="762" width="110.0" height="60" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="590.0" y="787" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">ColorReceiver</text>
+<text x="590.0" y="808" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">色センサー</text>
+<line x1="110.0" y1="732" x2="590.0" y2="732" stroke="#52606d" stroke-width="1.5"/>
+<line x1="230.0" y1="872" x2="230.0" y2="824" stroke="#52606d" stroke-width="1.5" marker-end="url(#inherit)"/>
+<rect x="165.0" y="872" width="130.0" height="60" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="230.0" y="897" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="13" font-weight="bold" fill="#1f2933" text-anchor="middle">SolarPanel</text>
+<text x="230.0" y="918" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#52606d" text-anchor="middle">ソーラーパネル</text>
+<text x="470.0" y="908" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#52606d" text-anchor="middle">…ほか</text>
+<rect x="700" y="762" width="445" height="170" rx="12" fill="#eafaf0" stroke="#1a9a4b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="724" y="798" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="18" font-weight="bold" fill="#1a9a4b" text-anchor="start">新しいギミックを足すとき</text>
+<text x="724" y="832" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">① クラスを1つ作る</text>
+<text x="724" y="860" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">② 登録表（GimmickRegistry）に1行</text>
+<text x="724" y="888" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">③ include を1行</text>
+<text x="724" y="922" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="bold" fill="#1a9a4b" text-anchor="start">→ 一番上の4つは1行も触らない</text>
 </svg>

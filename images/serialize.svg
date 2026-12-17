@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdb"/></marker><marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a9a4b"/></marker><marker id="inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L13,7 L0,14 z" fill="#ffffff" stroke="#52606d" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="500" fill="#ffffff"/>
+<rect x="30" y="110" width="300" height="250" rx="12" fill="#f3f5f8" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="180.0" y="144" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">扉（Door）のメンバ変数</text>
+<text x="58" y="182" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">position</text>
+<text x="58" y="214" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">size</text>
+<text x="58" y="246" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">requiredReceivers</text>
+<text x="58" y="278" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">openSpeed</text>
+<text x="58" y="310" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">isLatch</text>
+<rect x="870" y="110" width="300" height="250" rx="12" fill="#f3f5f8" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="1020.0" y="144" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">JSON ファイル</text>
+<text x="894" y="182" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#1f2933" text-anchor="start">"position": [900, 0]</text>
+<text x="894" y="214" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#1f2933" text-anchor="start">"size": [40, 300]</text>
+<text x="894" y="246" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#1f2933" text-anchor="start">"requiredReceivers": ["R1"]</text>
+<text x="894" y="278" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#1f2933" text-anchor="start">"openSpeed": 2.0</text>
+<text x="894" y="310" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="14" font-weight="normal" fill="#1f2933" text-anchor="start">"isLatch": false</text>
+<rect x="430" y="140" width="340" height="190" rx="14" fill="#fff6e6" stroke="#e08a00" stroke-width="2.5"/>
+<text x="600.0" y="182" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="19" font-weight="bold" fill="#e08a00" text-anchor="middle">Door::Serialize(archive)</text>
+<text x="600.0" y="218" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="middle">「この変数は JSON のこの名前」を</text>
+<text x="600.0" y="240" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="middle">1回ずつ並べるだけ</text>
+<text x="600.0" y="280" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="bold" fill="#e08a00" text-anchor="middle">書き出しも読み込みも、この関数1つ</text>
+<path d="M180.0,106 L180.0,62 L1020.0,62 L1020.0,104" fill="none" stroke="#2f6fdb" stroke-width="3" marker-end="url(#arrowBlue)"/>
+<line x1="600.0" y1="62" x2="600.0" y2="138" stroke="#2f6fdb" stroke-width="3"/>
+<rect x="390.0" y="40" width="420" height="40" rx="20" fill="#ffffff" stroke="#2f6fdb" stroke-width="2"/>
+<text x="600.0" y="67" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="bold" fill="#2f6fdb" text-anchor="middle">書き出し（Save JSON）：メンバ変数 → JSON</text>
+<path d="M1020.0,364 L1020.0,408 L180.0,408 L180.0,366" fill="none" stroke="#1a9a4b" stroke-width="3" marker-end="url(#arrowGreen)"/>
+<line x1="600.0" y1="332" x2="600.0" y2="408" stroke="#1a9a4b" stroke-width="3"/>
+<rect x="390.0" y="388" width="420" height="40" rx="20" fill="#ffffff" stroke="#1a9a4b" stroke-width="2"/>
+<text x="600.0" y="415" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="bold" fill="#1a9a4b" text-anchor="middle">読み込み（Load JSON）：JSON → メンバ変数</text>
+<text x="600" y="482" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">同じ関数で両方するので、「書き出したのに読み込み忘れた」ずれが起きない</text>
+</svg>

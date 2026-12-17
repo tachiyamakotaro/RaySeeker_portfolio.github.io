@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter><radialGradient id="lamp"><stop offset="0" stop-color="#fffbe6"/><stop offset="1" stop-color="#ffcc33"/></radialGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdb"/></marker><marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a9a4b"/></marker><marker id="inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L13,7 L0,14 z" fill="#ffffff" stroke="#52606d" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="520" fill="#ffffff"/>
+<rect x="20" y="20" width="370" height="410" rx="14" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="42" y="58" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="start">Stop</text>
+<text x="95.2" y="58" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="19" font-weight="bold" fill="#1f2933" text-anchor="start">（止まる）</text>
+<rect x="38" y="78" width="334" height="220" rx="10" fill="#1b2433"/>
+<polyline points="78,228 262,228" fill="none" stroke="#ffd54a" stroke-width="12" stroke-opacity="0.45" filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round"/><polyline points="78,228 262,228" fill="none" stroke="#fff3b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78" cy="228" r="22" fill="#ffd54a" opacity="0.35" filter="url(#glow)"/><circle cx="78" cy="228" r="14" fill="url(#lamp)" stroke="#c99700" stroke-width="2"/>
+<rect x="262" y="118" width="80" height="160" rx="4" fill="#8a7f72" stroke="#5f564c" stroke-width="2"/>
+<line x1="262" y1="158" x2="342" y2="158" stroke="#5f564c" stroke-width="2"/>
+<line x1="262" y1="198" x2="342" y2="198" stroke="#5f564c" stroke-width="2"/>
+<line x1="262" y1="238" x2="342" y2="238" stroke="#5f564c" stroke-width="2"/>
+<line x1="302" y1="118" x2="302" y2="158" stroke="#5f564c" stroke-width="2"/>
+<line x1="282" y1="158" x2="282" y2="198" stroke="#5f564c" stroke-width="2"/>
+<line x1="317" y1="198" x2="317" y2="238" stroke="#5f564c" stroke-width="2"/>
+<circle cx="262" cy="228" r="9" fill="#fff3b0" filter="url(#glow)"/>
+<text x="248" y="206" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14" font-weight="normal" fill="#ffe9a8" text-anchor="end">ここで終わり</text>
+<text x="205.0" y="332" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="middle">そこで光が止まる</text>
+<text x="42" y="370" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">使っているギミック</text>
+<text x="42" y="394" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">地形・閉じた扉</text>
+<rect x="415" y="20" width="370" height="410" rx="14" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="437" y="58" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="start">Reflect</text>
+<text x="530.1" y="58" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="19" font-weight="bold" fill="#1f2933" text-anchor="start">（反射する）</text>
+<rect x="433" y="78" width="334" height="220" rx="10" fill="#1b2433"/>
+<polyline points="473,228 647,228 647,94" fill="none" stroke="#ffd54a" stroke-width="12" stroke-opacity="0.45" filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round"/><polyline points="473,228 647,228 647,94" fill="none" stroke="#fff3b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="473" cy="228" r="22" fill="#ffd54a" opacity="0.35" filter="url(#glow)"/><circle cx="473" cy="228" r="14" fill="url(#lamp)" stroke="#c99700" stroke-width="2"/>
+<line x1="609" y1="266" x2="685" y2="190" stroke="#dfe9f5" stroke-width="9" stroke-linecap="round"/>
+<line x1="613" y1="270" x2="689" y2="194" stroke="#6b7c93" stroke-width="5" stroke-linecap="round"/>
+<line x1="647" y1="228" x2="613" y2="194" stroke="#9ec5ff" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowBlue)"/>
+<text x="603" y="184" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#9ec5ff" text-anchor="end">面の向き</text>
+<path d="M641,114 L647,100 L653,114" fill="none" stroke="#fff3b0" stroke-width="3"/>
+<text x="600.0" y="332" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="middle">当たった面の向きで曲がって進む</text>
+<text x="437" y="370" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">使っているギミック</text>
+<text x="437" y="394" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">反射鏡</text>
+<rect x="810" y="20" width="370" height="410" rx="14" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="832" y="58" font-family="Consolas,'Cascadia Mono','Menlo','Noto Sans Mono CJK JP',monospace" font-size="22" font-weight="bold" fill="#1f2933" text-anchor="start">Absorb</text>
+<text x="911.8" y="58" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="19" font-weight="bold" fill="#1f2933" text-anchor="start">（受け取って止まる）</text>
+<rect x="828" y="78" width="334" height="220" rx="10" fill="#1b2433"/>
+<polyline points="868,228 1052,228" fill="none" stroke="#ffd54a" stroke-width="12" stroke-opacity="0.45" filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round"/><polyline points="868,228 1052,228" fill="none" stroke="#fff3b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="868" cy="228" r="22" fill="#ffd54a" opacity="0.35" filter="url(#glow)"/><circle cx="868" cy="228" r="14" fill="url(#lamp)" stroke="#c99700" stroke-width="2"/>
+<rect x="1046" y="182" width="72" height="92" rx="10" fill="#ffd54a" opacity="0.45" filter="url(#glow)"/>
+<rect x="1052" y="188" width="60" height="80" rx="8" fill="#ffe680" stroke="#c99700" stroke-width="3"/>
+<circle cx="1082" cy="222" r="13" fill="#fffbe6" stroke="#c99700" stroke-width="2"/>
+<rect x="1075" y="234" width="14" height="9" rx="2" fill="#c99700"/>
+<text x="1040" y="260" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="bold" fill="#ffe9a8" text-anchor="end">点灯！</text>
+<text x="1040" y="172" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#ffe9a8" text-anchor="end">色も記録</text>
+<circle cx="1034" cy="188" r="5" fill="#ff5a5a"/>
+<circle cx="1020" cy="188" r="5" fill="#4cd964"/>
+<circle cx="1006" cy="188" r="5" fill="#4c8dff"/>
+<text x="995.0" y="332" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="16" font-weight="bold" fill="#1f2933" text-anchor="middle">「当たった」と光の色を記録して止まる</text>
+<text x="832" y="370" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" font-weight="normal" fill="#52606d" text-anchor="start">使っているギミック</text>
+<text x="832" y="394" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">光スイッチ・氷・</text>
+<text x="832" y="416" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">ソーラーパネル・色センサー</text>
+<rect x="20" y="450" width="1160" height="56" rx="10" fill="#e8f1fd" stroke="#2f6fdb" stroke-width="1.5"/>
+<text x="600" y="476" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="17" font-weight="bold" fill="#1f2933" text-anchor="middle">光の計算（LightTracer）は、一番近くで当たったギミックが返す「反応」だけを見て次を決める</text>
+<text x="600" y="497" font-family="'Yu Gothic UI','Yu Gothic','Meiryo','Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" font-weight="normal" fill="#2f6fdb" text-anchor="middle">→ 光に反応するギミックを新しく足しても、光の計算は1行も変わらない</text>
+</svg>

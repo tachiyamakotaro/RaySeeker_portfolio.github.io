@@ -1,4 +1,4 @@
-﻿<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 
 <h1>ゲームプログラマー ポートフォリオ</h1>
 
@@ -31,7 +31,8 @@
 &emsp;&emsp;&emsp;**ゲームプレイプログラマー**（ゲームの「遊び」の部分を作るプログラマー）
 
 ### ■ 自分の強み（長所）
-的確な仕様把握に基づく、効率的なアーキテクチャの設計・実装力<br>
+**的確な仕様把握に基づく、効率的なアーキテクチャの設計・実装力**
+
 私は「いかに無駄なく手戻りを防ぐか」を徹底し、事前に仕様を完璧に把握した上で最適なプログラムを構築する強みを持っています。<br>
 手作業の手間を排除する効率的な仕組みづくりを得意としており、本作でも、**新しいギミックを「クラス1つ＋登録1行」で足せる構造**や、**ビルドせずにステージを作り直せる ImGui のステージエディター**など、作る人が迷わず速く作業できる仕組みを自ら設計・具現化しました。
 
@@ -41,9 +42,16 @@
 プライベートでしっかり感性を刺激し、オンとオフの切り替えを行うことが、平日の高い開発パフォーマンスや要領の良いタスク完遂へと繋がっています。
 
 ### ■ 好きなエンタメ
-RPG・アクションゲーム（特に国内外のトレンドや「メトロイドヴァニア」）<br>
-普段からRPGやアクションゲームを好んでプレイしており、
-最近では、Nintendo Switch 2 でフルリメイクされた『ゼルダの伝説 時のオカリナ』や、『プラグマタ』、『スプラトゥーン レイダース』、『空の軌跡 the 1st』、『大悪逆令嬢 ストラテジーオブリリィ』を遊びました。<br>
+**RPG・アクションゲーム（特に国内外のトレンドや「メトロイドヴァニア」）**
+
+普段からRPGやアクションゲームを好んでプレイしており、最近は次の作品を遊びました。
+
+- Nintendo Switch 2 でフルリメイクされた『ゼルダの伝説 時のオカリナ』
+- 『プラグマタ』
+- 『スプラトゥーン レイダース』
+- 『空の軌跡 the 1st』
+- 『大悪逆令嬢 ストラテジーオブリリィ』
+
 中でも、特に海外のインディーシーンで熱狂的な人気を誇る「メトロイドヴァニア」というジャンルに強い関心を持っています。<br>
 また、海外発の『ホロウナイト：シルクソング』をプレイし、その洗練されたレベルデザインを体感しました。<br>
 世界中で愛されるこのジャンルを深く分析・研究することは、グローバルなゲーム事情やトレンドを掴むきっかけになっており、自身の開発における演出やギミックの引き出しを広げることにも繋がっています。
@@ -54,18 +62,15 @@ RPG・アクションゲーム（特に国内外のトレンドや「メトロ�
 | :--- | :--- |
 | タイトル | Ray Seeker（レイシーカー） |
 | 制作人数 | 1人 |
-| 製作期間 | 2026年9月～現在 |
+| 制作期間 | 2026年9月～現在 |
 | ゲームジャンル | 光の謎解き × 横スクロールアクション |
 | プレイ人数 | 1 |
 | 対応ハード | PC (Windows 11) / Xbox コントローラー |
 | 使用言語 | C++ / HLSL / Python（ツール） |
 | エンジン | **OCTEngine（自作）**<br>学校配布の最小構成のフレームワーク（K2EngineLow / DirectX12）の上に、描画まわりを一から自作 |
-| 使用ライブラリ | Dear ImGui / nlohmann/json / Effekseer |
+| 使用ライブラリ | Dear ImGui / nlohmann json / Effekseer |
 | 使用ツール | Visual Studio 2026<br>Visual Studio Code<br>3ds Max 2026<br>Adobe Photoshop 2026<br>GitHub |
 | GitHub URL | https://github.com/tachiyamakotaro/OCTEngine |
-
----
-
 
 <br><br><br><br>
 
@@ -73,12 +78,30 @@ RPG・アクションゲーム（特に国内外のトレンドや「メトロ�
 
 ## ゲーム紹介
 
-「その光、どこへ曲げる？」光を操って道を切り開く、横スクロールの謎解きアクション！<br>
-本作は、遺跡の中を進みながら、光を反射させて仕掛けを動かし、制限時間内にゴールを目指す横スクロールアクションゲームです。<br>
-【本作のウリ：小学生の理科の「光の実験」がそのままギミックに】反射鏡で光を曲げる、光で氷を溶かす、暗い所を照らす、ソーラーパネルで電気をためる、決まった色の光でセンサーを反応させる――子どもの頃に楽しかった理科の実験を思い出しながら、**現実の現象で説明できる＝初めて遊ぶ人にも伝わる** ギミックを作りました。<br>
-【組み合わせで深まる謎解き】ステージ1〜3でギミックを1つずつ覚え、ステージが進むにつれて「氷＋ソーラーパネル」「暗闇＋氷」「ソーラーパネル＋色の光」のように組み合わさっていきます。最終ステージでは、それまでのギミックをすべて使った3部屋の謎に挑みます（全10ステージ）。<br>
-落下でやり直すときはギミックの状態をそのまま残し、時間切れのときだけ最初からやり直す仕様にして、**「謎を解いた分は無駄にならない」** 遊び心地にしています。<br><br>
-<img src="./images/rayseeker_play1.png" width="60%"><br>
+### ■ 「その光、どこへ曲げる？」
+光を操って道を切り開く、横スクロールの謎解きアクションです。<br>
+遺跡の中を進みながら光を反射させて仕掛けを動かし、制限時間内にゴールを目指します。
+
+<img src="./images/rayseeker_play1.png" width="60%">
+
+### ■ 本作のウリ：小学生の理科の「光の実験」がそのままギミックに
+子どもの頃に楽しかった理科の実験をもとに、**現実の現象で説明できる＝初めて遊ぶ人にも伝わる** ギミックを作りました。
+
+- 反射鏡で光を曲げる
+- 光で氷を溶かす
+- 暗い所を照らす
+- ソーラーパネルで電気をためる
+- 決まった色の光でセンサーを反応させる
+
+### ■ 組み合わせで深まる謎解き（全10ステージ）
+- ステージ1〜3：ギミックを1つずつ覚える
+- ステージが進むと：「氷＋ソーラーパネル」「暗闇＋氷」「ソーラーパネル＋色の光」のように組み合わさる
+- 最終ステージ：それまでのギミックをすべて使った3部屋の謎に挑む
+
+### ■ 謎を解いた分は無駄にならない
+- 落下でやり直すとき → ギミックの状態はそのまま
+- 時間切れのとき → 最初からやり直し
+
 <img src="./images/rayseeker_play2.png" width="60%">
 
 
@@ -88,7 +111,8 @@ RPG・アクションゲーム（特に国内外のトレンドや「メトロ�
 
 ## 技術的な見どころ
 
-本作は、**ゲームプレイ（ギミック）・ツール（ステージエディター）・エンジン（描画）** の3つを、すべて1人で作っています。
+本作は、**ゲームプレイ（ギミック）・ツール（ステージエディター）・エンジン（描画）** の3つを、すべて1人で作っています。<br>
+ソースコードは GitHub（https://github.com/tachiyamakotaro/OCTEngine ）で見られます。
 
 | | 見どころ | ひとことで |
 | :--- | :--- | :--- |
@@ -112,31 +136,12 @@ RPG・アクションゲーム（特に国内外のトレンドや「メトロ�
 
 <img src="./images/gimmick_architecture.svg" width="80%">
 
-```cpp
-class GimmickBase
-{
-public:
-	// ---- ゲーム中 ----
-	virtual UpdatePhase GetUpdatePhase() const { return UpdatePhase::Signal; }	// 何番目に更新するか
-	virtual void Update(const GimmickUpdateContext& context) {}
-	virtual CollisionKind GetCollision(math::Rect& outRect) const { return CollisionKind::None; }
+`GimmickBase` は、次の4つのまとまりの仮想関数を持っています。ほかのコードは、この関数を呼ぶだけでギミックの種類を知りません。
 
-	// ---- 光 ----
-	virtual bool IntersectLight(const math::Vec2& origin, const math::Vec2& direction,
-	                            LightHit& outHit) const { return false; }	// 光に当たったらどうなるか
-
-	// ---- 信号（扉などのきっかけ）----
-	virtual bool IsSignalSource() const { return false; }
-	virtual bool IsSignalOn() const { return false; }
-
-	// ---- エディター・ファイル ----
-	virtual void DrawEditor(const EditorCanvas& canvas, bool isSelected) const = 0;
-	virtual void DrawInspector(GimmickInspector& inspector) {}
-	virtual void Serialize(GimmickArchive& archive) = 0;	// JSON の読み書き
-	virtual std::unique_ptr<GimmickBase> Clone() const = 0;	// 複製・Undo 用
-	// …
-};
-```
+- **ゲーム中**：何番目に更新するか・毎フレームの更新・当たり判定の形
+- **光**：光が当たったらどうなるか（止まる・反射する・受け取る）
+- **信号**：扉などを動かすきっかけになるか・今オンになっているか
+- **エディター・ファイル**：見取り図への表示・Inspector の欄・JSON の読み書き・複製（Undo 用）
 
 | | 作り直す前 | 作り直した後 |
 | :--- | :--- | :--- |
@@ -155,47 +160,18 @@ public:
 
 <img src="./images/update_phase.svg" width="80%">
 
-```cpp
-void Stage::Update(const float deltaTime, const std::vector<math::Rect>& bodies)
-{
-	const GimmickUpdateContext context = { deltaTime, bodies, m_gimmicks, m_lightResult };
-
-	m_gimmicks.Update(UpdatePhase::Input, context);	// 1. 踏まれる・触れられる物
-	m_lightTracer.Trace(m_gimmicks, m_lightResult);		// 2. 光の経路を計算
-	m_gimmicks.Update(UpdatePhase::Light, context);		// 3. 光を受ける物（光スイッチ・氷・ソーラーパネル・色センサー）
-	m_gimmicks.Update(UpdatePhase::Signal, context);	// 4. 信号を見て動く物（扉）
-	m_gimmicks.Update(UpdatePhase::Late, context);		// 5. ほかのギミックの結果を見て動く物
-}
-```
-
 ### 光の計算は、ギミックの種類を知らない
 
 光の計算（`LightTracer`）は、光の線分ごとに「一番近くで当たったギミック」を探し、**そのギミックが返す反応（LightResponse）** だけを見て次を決めます。<br>
 新しく光に反応するギミックを作っても、光の計算は1行も変わりません。
 
-```cpp
-switch (nearestHit.response)
-{
-case LightResponse::Absorb:		// 光スイッチ・氷など：光が当たったことにして止まる（光の色も記録する）
-	out.AddLit(nearestGimmick, color);
-	return;
+<img src="./images/light_response.svg" width="80%">
 
-case LightResponse::Reflect:	// 反射鏡：面の向きで反射して続ける
-	direction = math::Normalize(math::Reflect(direction, nearestHit.normal));
-	origin = hitPoint + direction * RAY_EPSILON;
-	break;
-
-case LightResponse::Stop:		// 壁など：止まる
-default:
-	return;
-}
-```
-
-| 反応 | 使っているギミック |
-| :--- | :--- |
-| Stop（止まる） | 地形・閉じた扉・ソーラーパネルの付いていない面 |
-| Reflect（反射する） | 反射鏡（回す・レールで動かす・固定の3種類。両面・片面も選べる） |
-| Absorb（受け取って止まる） | 光スイッチ・氷・ソーラーパネル・色センサー |
+| 反応 | 光はどうなるか | 使っているギミック |
+| :--- | :--- | :--- |
+| Stop（止まる） | そこで止まる | 地形・閉じた扉・ソーラーパネルの付いていない面 |
+| Reflect（反射する） | 当たった面の向きで反射して、そのまま進む | 反射鏡（回す・レールで動かす・固定の3種類。両面・片面も選べる） |
+| Absorb（受け取って止まる） | 「光が当たった」ことと光の色を記録して止まる | 光スイッチ・氷・ソーラーパネル・色センサー |
 
 ### 小学生の理科から作ったギミック
 
@@ -271,51 +247,31 @@ default:
 ### エディターは、ギミックの種類を知らない
 
 エディターの「追加」ボタン・一覧・見取り図・Inspector は、**登録表（GimmickRegistry）とギミックの仮想関数だけ** で作っています。<br>
-作り直す前は、プロパティの表示だけで switch 文の case が15個・約220行ありましたが、今は次の数行です。新しいギミックを足しても、エディターは1行も触りません。
+新しいギミックを足しても、エディターは1行も触りません。
 
-```cpp
-case SelectionType::Gimmick:
-{
-	GimmickBase* gimmick = GetSelectedGimmick(stage);
-	ImGui::TextDisabled("%s", gimmick->GetTypeName());
+<!-- 要作成：扉・鏡・氷などを次々に選び、Inspector の欄が切り替わる GIF -->
+<img src="./images/editor_inspector_switch.gif" width="60%">
 
-	// 名前を変えたら、扉などのつながりも新しい名前に付け替える
-	const std::string oldName = gimmick->name;
-	if (EditName(gimmick->name) && gimmick->IsSignalSource())
-	{
-		stage.GetGimmicks().RenameSignal(oldName, gimmick->name);
-	}
-	// そのギミック自身の欄はギミックが描く
-	gimmick->DrawInspector(m_inspector);
-	break;
-}
-```
+- **Inspector の欄はギミック自身が描く**：作り直す前は、プロパティの表示だけで switch 文の case が15個・約220行ありました。今はエディターが共通の欄（種類・名前）だけを出し、その下はギミックの `DrawInspector` に任せるので、数行で済んでいます。
+- **名前を変えると、つながりも付け替える**：受光器などの名前を変えると、その名前を使っている扉のつながりも自動で新しい名前に変わります。
 
 ### JSON によるデータ駆動
 
 ステージは **「ステージの表に1行 ＋ JSON 2つ（地形・ギミック）」** で増やせます。配置の調整は JSON を直して「Reload JSON」を押すだけで、ビルドはいりません。
 
+<!-- 要作成：左に VS Code の JSON、右にゲーム画面。値を書き換えて保存 →「Reload JSON」→ ゲームの中ですぐ変わるところを録画した GIF（5〜10秒） -->
+<img src="./images/json_reload.gif" width="80%">
+
 <img src="./images/stage_data_flow.svg" width="80%">
 
-```json
-{ "type": "Door", "name": "Door1", "position": [900.0, 0.0], "size": [40.0, 300.0], "requiredReceivers": ["R1"], "openSpeed": 2.0 }
-```
-
-読み込みは `"type"`（クラス名）から登録表でギミックを作り、値はそのギミックの `Serialize` に任せます。**読み込み側もギミックの種類を知らない** ので、ステージごとに登場するギミックが違っても、新しいギミックを足しても、読み込みのコードは変わりません。
+読み込みは `"type"`（クラス名）から登録表でギミックを作り、値はそのギミックに任せます。**読み込み側もギミックの種類を知らない** ので、ステージごとに登場するギミックが違っても、新しいギミックを足しても、読み込みのコードは変わりません。
 
 ### 書き出しと読み込みを1つの関数にした（Serialize）
 
-```cpp
-void Door::Serialize(GimmickArchive& archive)
-{
-	RectGimmick::Serialize(archive);	// "position" と "size"
-	archive.Field("requiredReceivers", requiredReceivers);
-	archive.Field("openSpeed", openSpeed);
-	archive.Field("isLatch", isLatch);
-}
-```
+<img src="./images/serialize.svg" width="70%">
 
-`archive` が書き出しモードなら「メンバ変数 → JSON」、読み込みモードなら「JSON → メンバ変数」になります。**同じ関数で両方をするので、「書き出したのに読み込み忘れた」というずれが構造的に起きません。**
+各ギミックは `Serialize` という関数を1つだけ持ち、その中で「どの値を JSON のどの名前で持つか」を並べます。<br>
+書き出しのときは「メンバ変数 → JSON」、読み込みのときは「JSON → メンバ変数」として同じ関数を使います。**同じ関数で両方をするので、「書き出したのに読み込み忘れた」というずれが構造的に起きません。**
 
 ### 壊れにくさ
 
@@ -333,10 +289,7 @@ void Door::Serialize(GimmickArchive& archive)
 
 プレイヤーの調整値・カメラ・サウンド・アウトラインなどを変えるデバッグウィンドウも、1つの関数（約250行）に全部書いていたのを、**機能のフォルダごとの `○○Editor` クラス**（`PlayerEditor`・`CameraEditor` など）に分けました。
 
-- **尋ねるな、命じろ**：ウィンドウはシーンの処理（ステージの切り替え・リスタートなど）を直接呼ばず、「押されたボタン」を戻り値で返します。シーンはウィンドウを描き終えてから、それを自分で処理します。
-  ```cpp
-  ApplyEditorRequest(m_inGameEditor.Draw(MakeEditorStatus()));
-  ```
+- **尋ねるな、命じろ**：ウィンドウはシーンの処理（ステージの切り替え・リスタートなど）を直接呼ばず、「押されたボタン」を戻り値で返します。シーンはウィンドウを描き終えてから、それを自分で処理します。<br>
   これで「ボタンを押した瞬間にステージを作り直し、消えたステージを指したままウィンドウの続きを描く」という危ない順番がなくなりました。
 - **デメテルの法則**：各 Editor には、その Editor が使う物だけを渡します（`PlayerEditor` にはプレイヤーの調整値だけ）。
 
@@ -367,27 +320,32 @@ void Door::Serialize(GimmickArchive& archive)
 ### ライティング
 
 アンビエント（環境光）・ディフューズ（拡散反射）・スペキュラ（鏡面反射）に、スペキュラマップ・ノーマルマップ・ポイントライト・スポットライトを加えています。<br>
+デバッグウィンドウで「どこまで光を計算するか」を切り替えられるようにして、1段ずつ足したときの見え方を比べました。
+
+<img src="./images/lighting_steps.gif" width="70%">
+
+| 段階 | 見え方 |
+| :--- | :--- |
+| ① ライトなし | テクスチャの色そのまま。立体感がない |
+| ② ＋環境光 | 全体を同じだけ照らす光。面の向きで明るさが変わらない |
+| ③ ＋拡散反射 | 光が当たる向きの面ほど明るくなり、床の上面と壁の正面の違いが出る |
+| ④ ＋鏡面反射・ノーマルマップ | つやと細かい凹凸の陰影が加わる（いつもの見た目） |
+
+平行光の向きもゲームを動かしたまま変えられるので、光が当たる面が変わる様子も確かめています。
+
+<img src="./images/light_direction.gif" width="70%">
+
 C++ の構造体とシェーダーの定数バッファの並び（16バイト区切り）を合わせる必要があるので、ギミック専用のシェーダーにライトの値を渡す構造体には `static_assert` を入れて、並びがずれたらビルドで気づけるようにしました。
 
 ### VSM によるソフトシャドウ
 
-影はシャドウマップに「深度」と「深度の2乗」を描き、シャドウマップ自体をガウシアンブラーでぼかしてから、**チェビシェフの不等式** で「影である確率」を求める VSM（Variance Shadow Maps）で、縁のやわらかい影にしています。
+影は VSM（Variance Shadow Maps）という方法で、縁のやわらかい影にしています。
 
-```hlsl
-float CalcShadowRateVSM(float2 shadowMapUV, float zInLVP)
-{
-    zInLVP -= shadowBias;
-    float2 moments = g_shadowMap.Sample(Sampler, shadowMapUV).xy;	// ぼかし済みの (E[d], E[d^2])
+1. シャドウマップに「深度」と「深度の2乗」を描く
+2. シャドウマップ自体をガウシアンブラーでぼかす
+3. ぼかした値から「平均」と「ばらつき（分散）」を求め、**チェビシェフの不等式** で「影である確率」を出す
 
-    if (zInLVP <= moments.x) { return 0.0f; }	// 平均より手前なら光が当たっている
-
-    float variance = moments.y - moments.x * moments.x;	// 分散 = E[d^2] - E[d]^2
-    variance = max(variance, 0.00002f);
-    float d = zInLVP - moments.x;
-    float pMax = variance / (variance + d * d);	// 光が届く確率の上限
-    return 1.0f - pMax;
-}
-```
+平均より手前にある所は必ず光が当たっているとして、奥にある所だけ確率を計算します。確率なので、影の縁が0か1かではなく、なめらかに変わります。
 
 ### HDR と「α にカメラからの距離を書く」工夫
 
@@ -396,23 +354,21 @@ float CalcShadowRateVSM(float2 shadowMapUV, float zInLVP)
 
 半透明の物（光の筋・暗闇・ガラスなど）を描くと α が上書きされて距離が壊れるので、半透明の合成では **色だけ混ぜて α は残す** ブレンドの設定にしました。
 
+### 被写界深度（ピントが合っていない所をぼかす）
+
+<img src="./images/dof_compare.gif" width="70%">
+
+描き終えた絵を `DualBlur` でぼかした「ボケ版」を作り、くっきりした絵と混ぜています。<br>
+混ぜる割合は、α に書いた **カメラからの距離** と「ピントが合う距離」の差で決めます（差が「ピントの合う幅」を超えた所は、完全にボケ版になる）。<br>
+距離は上の工夫で α に入っているので、被写界深度のために新しい描画先は増やしていません。ピントの距離と幅はデバッグウィンドウから変えられます。
+
 ### アウトライン（深度の差で縁を見つける後処理）
 
-<img src="./images/render_outline.png" width="70%">
+<img src="./images/outline_compare.gif" width="70%">
 
 アニメ調の見た目にするため、キャラクター・足場・ギミックの縁に線を引いています。<br>
-モデルごとに設定がいらないように、描き終えた絵を1枚読み、**まわり8方向に自分より一定以上「奥」のピクセルがあれば、自分は手前の物の縁** として線の色にする後処理にしました。
-
-```hlsl
-float maxDiff = 0.0f;
-[unroll]
-for (int i = 0; i < 8; i++)
-{
-    float neighbor = min(sceneTexture.Sample(Sampler, In.uv + DIRECTIONS[i] * pixel).a, MAX_DISTANCE);
-    maxDiff = max(maxDiff, neighbor - centerDistance);	// 隣が自分よりどれだけ奥か
-}
-float edge = smoothstep(depthThreshold, depthThreshold * 1.5f, maxDiff);	// しきい値付近をなめらかにしてチラつきを防ぐ
-```
+モデルごとに設定がいらないように、描き終えた絵を1枚読み、**まわり8方向に自分より一定以上「奥」のピクセルがあれば、自分は手前の物の縁** として線の色にする後処理にしました。<br>
+「一定以上」の境目をくっきり切ると線がチラつくので、境目の近くはなめらかに線の濃さを変えています。
 
 湯気などのパーティクルは距離を正しく書かないので、線を引いたあとに描く順番にしています。
 
